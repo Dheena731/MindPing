@@ -41,3 +41,32 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+# Additional Flutter/Platform/IDE/OS files to ignore
+pubspec.lock
+flutter_01.log
+android/local.properties
+android/.gradle/
+android/build/
+ios/Pods/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.xcworkspace/
+ios/Runner.xcodeproj/xcuserdata/
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/Runner.xcworkspace/
+macos/Runner.xcodeproj/project.xcworkspace/
+macos/Runner.xcodeproj/xcuserdata/
+linux/flutter/
+windows/flutter/
+web/.dart_tool/
+*.hive
+*.lock
+*.tmp
+Thumbs.db
+# Uncomment to ignore VS Code settings
+# .vscode/

@@ -1,16 +1,55 @@
-# mindping
 
-A new Flutter project.
+# MindPing
+
+MindPing is a cross-platform mental wellness journal and notification app built with Flutter. It helps users track their daily thoughts, moods, and activities, while providing timely reminders to encourage regular journaling and self-reflection.
+
+## Features
+- **Journal Entries:** Create, edit, and view daily journal entries.
+- **Dashboard:** Visualize your mood and activity trends over time.
+- **History:** Browse and search past entries.
+- **Notifications:** Get reminders to journal using local notifications.
+- **Settings:** Customize notification times and app preferences.
+- **Cross-Platform:** Runs on Android, iOS, Windows, macOS, Linux, and Web.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
+- [Flutter SDK](https://flutter.dev/docs/get-started/install)
+- Dart
+- Android Studio, VS Code, or Xcode (for platform-specific builds)
 
-A few resources to get you started if this is your first Flutter project:
+### Installation
+1. Clone the repository:
+	```sh
+	git clone https://github.com/Dheena731/MindPing.git
+	cd MindPing
+	```
+2. Install dependencies:
+	```sh
+	flutter pub get
+	```
+3. Run the app:
+	```sh
+	flutter run
+	```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Project Structure
+- `lib/` - Main Dart code (UI, models, screens, helpers)
+- `android/`, `ios/`, `macos/`, `windows/`, `linux/` - Platform-specific code
+- `assets/` - Images and icons
+- `test/` - Widget and unit tests
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+- Flutter
+- Hive (local database)
+- Local Notifications
+- Timezone
+
+## Contributing
+Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
+
+## License
+This project is licensed under the MIT License.
+
+## Author
+[Dheena731](https://github.com/Dheena731)
